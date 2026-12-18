@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arxiv Translate"
+  short_description: "逐章翻译 LaTeX 论文，编译中文 PDF 并复核公式、术语和版面"
+  default_prompt: "请使用 $arxiv-translate 完成当前论文的翻译和质量复核。"

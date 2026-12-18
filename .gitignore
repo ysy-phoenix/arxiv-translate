@@ -1,0 +1,17 @@
+node_modules/
+data/
+dist/
+.env*
+.DS_Store
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.xdv
+*.run.xml
